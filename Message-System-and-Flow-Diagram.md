@@ -1,3 +1,4 @@
+## Messages
 | Message | Direction | When | Content |
 | --- | --- | --- | --- |
 | ConnectSuccessMessage | Master -> A Worker | Worker에서 Channel을 열었을 때, Master에 연결된 Worker의 수가 아직 부족할 경우 | None |
@@ -10,4 +11,6 @@
 | MergeDoneMessage | A Worker -> Master | 다른 모든 worker들로부터 ShuffleMessage를 받아 merge를 끝낸 뒤 | None |
 | TerminationMessage | Master -> All Workers | 모든 worker들로부터 MergeDoneMessage를 받은 뒤 | None |
 
+
+## Flow Diagram
 ![Flow Diagram](https://user-images.githubusercontent.com/35210772/141291993-e411c941-8afd-4081-af84-318ec602d0d7.png)
