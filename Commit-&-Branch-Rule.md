@@ -1,8 +1,9 @@
 ## Branch Name
 network/connect-master-worker  
 sorting/external-sort  
+general/do-chore
 
-- prefix: 수민은 network/, 수빈은 sorting/
+- prefix: 수민은 network/, 수빈은 sorting/, 그 외 기타 작업은 general/
 - 단어 구분은 dash(-)
 
 ## Commit Message
