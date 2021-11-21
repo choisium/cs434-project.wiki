@@ -1,3 +1,10 @@
+## Data Structure
+- WorkerInfo
+  - id: Int
+  - ip: String
+  - port: Int
+  - keyRange: (String, String). 각 string은 길이 10짜리. 각각 커버해야 하는 범위를 keyRange._1 이상, keyRange._2 이하
+
 ## package network
 ### Master(main)
 ### Worker(main)
