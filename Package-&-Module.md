@@ -1,17 +1,41 @@
-## Data Structure
+## package message
+- connection.proto
+  - master-worker 통신에 사용되는 message들을 정의
+- shuffle.proto
+  - worker-worker 통신에 사용되는 message들을 정의
+
+## package commmon
 - WorkerInfo
-  - id: Int
-  - ip: String
-  - port: Int
-  - keyRange: (String, String). 각 string은 길이 10짜리. 각각 커버해야 하는 범위를 keyRange._1 이상, keyRange._2 이하
+  - worker info를 저장하는 class
+  - 포함되는 정보
+    - id: Int
+    - ip: String
+    - port: Int
+    - keyRange: (String, String). 각 string은 길이 10짜리. 각각 커버해야 하는 범위를 keyRange._1 이상, keyRange._2 이하
 
 ## package network
 ### Master(main)
+- Master server의 주요 로직이 수행됨.
+- NetworkServer를 가지고, worker의 NetworkClient로부터 받은 request를 처리해 response를 보냄.
 ### Worker(main)
+- Worker server의 주요 로직이 수행됨.
+- NetworkClient를 가지고, master의 NetworkServer로 request를 보냄
+- FileClient를 가지고, 다른 worker의 FileServer로 request를 보냄
+- FileServer를 가지고, 다른 worker의 FileClient로부터 받은 request를 처리해 response를 보냄
 ### NetworkServer
+- Master-Worker connection에 사용되는 서버.
+- master가 1개의 instance를 가진다.
+- connection.proto의 ConnectionGrpc의 rpc들을 구현한다.
 ### NetworkClient
+- Master-Worker connection에 사용되는 클라이언트.
+- 각 worker가 1개의 instance를 가진다.
 ### FileServer
+- Worker-Worker shuffling에 사용되는 서버.
+- 각 worker가 1개의 instance를 가진다.
+- shuffle.proto의 ShuffleGrpc의 rpc들을 구현한다.
 ### FileClient
+- Worker-Worker shuffling에 사용되는 클라이언트.
+- 각 worker가 1개의 instance를 가진다.
 
 ## package sorting
 ### InputFileHandler  
