@@ -1,3 +1,5 @@
+![module_structure](https://user-images.githubusercontent.com/35210772/143387459-85098c0d-5b7b-441c-a758-8206826f2d7f.png)
+
 ## package message
 - connection.proto
   - master-worker 통신에 사용되는 message들을 정의
