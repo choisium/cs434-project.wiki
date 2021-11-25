@@ -1,5 +1,5 @@
 ## Overall structure
-![module_structure](https://user-images.githubusercontent.com/35210772/143387459-85098c0d-5b7b-441c-a758-8206826f2d7f.png)
+![module_structure](https://user-images.githubusercontent.com/35210772/143457335-9307bd3a-74a4-46e8-8d1b-c3a1a8ff8b31.png)
 
 ## package message
 - connection.proto
