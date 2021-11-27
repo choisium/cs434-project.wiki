@@ -14,5 +14,6 @@ feature: add sorting library
   - general: 코드 외 작업. e.g. readme update
   - feature: 로직 개발
   - test: 테스트 코드 작성
+  - chore: 코드 내 로직과 관련 없는 작업. e.g. comment 수정
 - 포맷
   - [분류]: (동사) 내용
